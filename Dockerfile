@@ -34,6 +34,8 @@ RUN apt-get update \
 
 RUN R -e "install.packages(c('spdep', 'pals', 'RANN', 'tidyr'), repos = 'https://cloud.r-project.org')"
 
+RUN R -e "BiocManager::install('hdf5r', ask = FALSE, update = FALSE)"
+
 RUN R -e " \
   suppressPackageStartupMessages({ \
     library(spdep); \
