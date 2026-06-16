@@ -28,6 +28,8 @@ RUN apt-get update \
       libgdal-dev \
       libgeos-dev \
       libproj-dev \
+      libudunits2-dev \
+      libsqlite3-dev \
  && rm -rf /var/lib/apt/lists/*
 
 RUN R -e "install.packages(c('spdep', 'pals', 'RANN', 'tidyr'), repos = 'https://cloud.r-project.org')"
